@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="scripts/htmx-2.0.4.min.js"
+    ></script>
+    <script src="scripts/reload-client.js" type="module"></script>
+    <link rel="stylesheet" href="styles.css" />
+    <title>Dank Blog</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="title-wrapper">
+        <h1>Dank Blog</h1>
+        <span> A Blog by Dan K</span>
+      </div>
+      <button
+      hx-get="pages/about.html"
+      hx-target="#info-popover"
+      hx-swap="innerHTML"
+      popovertarget="info-popover"
+      popovertargetaction="show"
+
+      >&#128712;</button>
+    </header>
+    <main>
+      <div id="info-popover" popover></div>
+
+      <article class="card flex-column">
+        <h2>Welcome</h2>
+      </article>
+
+    </main>
+  </body>
+</html>
