@@ -1,0 +1,27 @@
+{
+  "name": "dank-blog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "export": "bun scripts/export.ts",
+    "start": "bun src/index.ts",
+    "test:hyper-dank": "bun test scripts/hyper-dank-compat.test.tsx",
+    "test:a11y": "bun scripts/test-a11y.ts",
+    "typecheck": "tsc --noEmit",
+    "validate": "bun scripts/validate.ts",
+    "verify": "bun scripts/verify.ts"
+  },
+  "dependencies": {
+    "@macavitymadcap/hyper-dank-automation": "^0.1.0",
+    "@macavitymadcap/hyper-dank-transport": "^0.1.0",
+    "@macavitymadcap/hyper-dank-ui": "^0.1.0",
+    "hono": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "pa11y": "^9.1.1",
+    "typescript": "^5"
+  }
+}
